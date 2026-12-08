@@ -147,3 +147,24 @@ Leave the PRs as drafts for this exercise. Merging a higher PR in a GitHub stack
 Continue any unfinished tickets on their own branches. Keep each PR description current so another developer can see its dependency, verification results and next action without reading your agent conversation.
 
 If an earlier PR changes, the branches above it need to pick up that change. Follow GitHub's [stack management guide](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/managing-stacked-pull-requests) before rebasing or updating remote branches. Those operations need separate approval. Merging the PRs is outside this exercise.
+
+### Optional: plan with `/wayfinder` instead of `grill-with-docs`
+
+In Lab 4, you planned the monthly-budget feature in one `grill-with-docs` session. Matt's `/wayfinder` skill is an alternative for features where:
+
+- You know the destination but not the way to get there.
+- The planning is too large for one session, or for the smart zone of its context window.
+
+You still need to know your destination: what you want to build. Wayfinder helps you find the way there, one decision at a time.
+
+The first wayfinder session agrees the destination with you and charts a map. The map is an issue in your issue tracker. Its child issues are decision tickets, each holding a question to settle before you build. You resolve each ticket in its own session. Depending on the ticket, that might be a grilling session, a prototype session or a research session. The answer is recorded on the ticket, so your tracker keeps a record of each decision and how you reached it.
+
+To try it, start with an idea larger than the monthly-budget feature:
+
+```text
+/mattpocock-skills:wayfinder I want to add shared household budgets with multiple currencies to this expense tracker.
+```
+
+Once every decision ticket is resolved, continue with the flow you already use: `/to-spec`, `/to-tickets`, then `/implement`, which also reviews the code.
+
+See [Matt's introduction to the wayfinder skill](https://www.youtube.com/watch?v=F3lL98Pj90o).
