@@ -178,6 +178,18 @@ This example uses GitHub Issues. If you use a local issue tracker, point the age
 
 The `/implement` skill runs checks, reviews the work and commits changes to the current branch.
 
+{{< details title="Read the skill first: implement" closed="true" >}}
+
+Open [`implement/SKILL.md`](https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/implement/SKILL.md). It is about 10 lines. Notice:
+
+- It fetches the ticket and states its title before starting. Check that the title matches the ticket you meant.
+- Where possible, it hands testing to [`tdd`](https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/tdd/SKILL.md): red before green, one test at a time, at the seams you agreed in Lab 4.
+- After committing, it calls [`code-review`](https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/code-review/SKILL.md). That skill runs two subagents in parallel, one checking repo standards and one checking the ticket. `implement` then commits any fixes on top.
+
+Keep this skill in mind for Lab 6. The `visual-code-review` skill you create there follows the same pattern of plain instructions in one `SKILL.md`.
+
+{{< /details >}}
+
 ```text
 /mattpocock-skills:implement #1
 ```
