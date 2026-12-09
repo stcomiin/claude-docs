@@ -157,7 +157,7 @@ In Lab 4, you planned the monthly-budget feature in one `grill-with-docs` sessio
 
 You still need to know your destination: what you want to build. Wayfinder helps you find the way there, one decision at a time.
 
-The first wayfinder session agrees the destination with you and charts a map. The map is an issue in your issue tracker. Its child issues are decision tickets, each holding a question to settle before you build. You resolve each ticket in its own session. Depending on the ticket, that might be a grilling session, a prototype session or a research session. The answer is recorded on the ticket, so your tracker keeps a record of each decision and how you reached it.
+The first wayfinder session agrees the destination with you and charts a map. The map is an issue in your issue tracker. Its child issues are decision tickets, each holding a question to settle before you build. Research tickets are handled by subagents while the map is charted. For each other ticket, start a new conversation and run `/mattpocock-skills:wayfinder` with the map's URL. Depending on the ticket, that might be a grilling session or a prototype session. The answer is recorded on the ticket, so your tracker keeps a record of each decision and how you reached it.
 
 To try it, start with an idea larger than the monthly-budget feature:
 
@@ -165,6 +165,6 @@ To try it, start with an idea larger than the monthly-budget feature:
 /mattpocock-skills:wayfinder I want to add shared household budgets with multiple currencies to this expense tracker.
 ```
 
-Once every decision ticket is resolved, continue with the flow you already use: `/to-spec`, `/to-tickets`, then `/implement`, which also reviews the code.
+Once every decision ticket is resolved, continue with the flow you already use: `/to-spec` with the map issue, `/to-tickets`, then `/implement`, which also reviews the code.
 
 See [Matt's introduction to the wayfinder skill](https://www.youtube.com/watch?v=F3lL98Pj90o).
