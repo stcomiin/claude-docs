@@ -35,10 +35,12 @@ We’ll start with [setup](/docs/setup-guide/) and the foundations on this page,
 
 ### Claude Products Overview
 
-**What are the differences between model subscriptions VS API-billing?**
+**How do subscriptions compare with API billing?**
 
+[Claude plans](https://claude.com/pricing) cost $20 per month for Pro, $100 for Max 5X and $200 for Max 20X (USD).
 
-- There are various subscription tiers for usage-based plans, which are Pro($20 USD), Max 5X($100 USD) and Max 20X($200 USD). Refer to [https://claude.com/pricing](https://claude.com/pricing) for more details. The actual dollar amount of LLM usage derived from the subscription plans are way higher than the equivalent money cost incurred through the Anthropic API.
+[Paweł Huryn](https://x.com/PawelHuryn/status/2137861908094910567) estimated that paying API rates for the Opus usage he measured on Claude Max would cost **46.4× the monthly fee**. For the $200 ChatGPT Pro plan, he estimated that equivalent GPT-6.3 Astra usage would cost about **$9,780** at API rates (48.9× the monthly fee). These figures describe his test. Neither plan gives you that amount in API credits.
+
 - Every input/output message and tool call consumes tokens, which translates directly to cost and latency.
 - API billing: pay per token. Flexible but expensive at agentic-coding volumes; easy to burn $100+ in a single long session with frontier models.
 - Subscription (Claude Pro/Max, ChatGPT Pro): flat monthly fee with two usage caps you need to know:
@@ -310,16 +312,6 @@ The quality of your prompt is the biggest lever you have on output quality. Thes
 - Narrate all requirements and details thoroughly in the prompt if already known, voice mode helps
 - [Provide specific context](https://code.claude.com/docs/en/best-practices#provide-specific-context-in-your-prompts). Including an explicit success condition (passing tests, a specific output, a diff that meets a criterion) lets the agent self-verify and reduces back-and-forth.
 
-
-### Adapt prompts when switching models
-
-Do not assume a prompt or effort setting tuned for one model will work unchanged on another. In [this Reddit discussion](https://www.reddit.com/r/ClaudeCode/comments/1xxsqu4/after_burning_tokens_with_fable_52_i_appreciate/), users reported both early stopping and excessive delegation with Fable 5.2. These are anecdotes, not a model ranking. The original comparison also used different effort levels for Fable and Opus.
-
-- Read the new model's prompting guide, then test a representative task in a fresh conversation. Keep the task and success criteria fixed; compare passing checks, review effort, elapsed time, and total cost including subagents. Tune effort separately for each model.
-- State whether you want a plan or implementation. For implementation, name the allowed edits, required checks, and actions that still need approval. Ask the agent to finish those steps or report a concrete blocker, rather than merely suggest what to do next.
-- Review inherited `CLAUDE.md`, skills, and delegation instructions when behavior changes. Specify when subagents are useful and which models they should use; check actual usage rather than assuming the prompt enforces a spending limit.
-
-[Anthropic's Fable 5.2 prompting guide](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) gives model-specific examples. Its code-ownership prompt can encourage refactoring, but Anthropic also reports higher token use and unsolicited changes. Do not add it to a narrowly scoped fix. Review the actual diff, not just the agent's summary, and keep permission controls in place.
 
 ### Modes
 
