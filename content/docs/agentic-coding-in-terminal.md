@@ -35,10 +35,12 @@ We’ll start with [setup](/docs/setup-guide/) and the foundations on this page,
 
 ### Claude Products Overview
 
-**What are the differences between model subscriptions VS API-billing?**
+**How do subscriptions compare with API billing?**
 
+[Claude plans](https://claude.com/pricing) cost $20 per month for Pro, $100 for Max 5X and $200 for Max 20X (USD).
 
-- There are various subscription tiers for usage-based plans, which are Pro($20 USD), Max 5X($100 USD) and Max 20X($200 USD). Refer to [https://claude.com/pricing](https://claude.com/pricing) for more details. The actual dollar amount of LLM usage derived from the subscription plans are way higher than the equivalent money cost incurred through the Anthropic API.
+[Paweł Huryn](https://x.com/PawelHuryn/status/2137861908094910567) estimated that paying API rates for the Opus usage he measured on Claude Max would cost **46.4× the monthly fee**. For the $200 ChatGPT Pro plan, he estimated that equivalent GPT-6.3 Astra usage would cost about **$9,780** at API rates (48.9× the monthly fee). These figures describe his test and are separate from any monthly API-credit benefits that may be available under the plans.
+
 - Every input/output message and tool call consumes tokens, which translates directly to cost and latency.
 - API billing: pay per token. Flexible but expensive at agentic-coding volumes; easy to burn $100+ in a single long session with frontier models.
 - Subscription (Claude Pro/Max, ChatGPT Pro): flat monthly fee with two usage caps you need to know:
